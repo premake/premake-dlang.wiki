@@ -1,4 +1,4 @@
-Adds version declarations to a project.
+Adds [version](http://dlang.org/version.html#version) declarations to a project.
 
 ```lua
 versionconstants { "versions" }
