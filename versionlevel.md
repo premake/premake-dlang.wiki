@@ -1,4 +1,4 @@
-Specify the version level.
+Specify the [version level](http://dlang.org/version.html#version).
 
 ```lua
 versionlevel (level)
