@@ -24,4 +24,4 @@ See premake [flags](https://github.com/premake/premake-core/wiki/flags) for usag
 
 ### Applies To ###
 
-Project and file configurations, though not all flags are yet supported for files across all exporters.
+Project and file configurations.
