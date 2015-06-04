@@ -1,4 +1,4 @@
-Adds debug identifier declarations to a project.
+Adds [debug identifier](http://dlang.org/version.html#debug) declarations to a project.
 
 ```lua
 debugconstants { "identifiers" }
