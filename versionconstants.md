@@ -1,4 +1,4 @@
-Adds version declaration to a project.
+Adds version declarations to a project.
 
 ```lua
 versionconstants { "versions" }
