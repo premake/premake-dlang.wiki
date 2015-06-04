@@ -1,4 +1,4 @@
-Specify the debug level.
+Specify the [debug level](http://dlang.org/version.html#debug).
 
 ```lua
 debuglevel (level)
