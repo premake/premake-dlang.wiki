@@ -16,29 +16,17 @@ to your project definition and populate with .d files.
 
 ### APIs ###
 
-* [flags](flags)
-  * CodeCoverage
-  * Deprecated
-  * Documentation
-  * GenerateHeader
-  * GenerateJSON
-  * GenerateMap
-  * NoBoundsCheck
-  * Profile
-  * Quiet
-  * RetainPaths
-  * SeparateCompilation
-  * SymbolsLikeC
-  * UnitTest
-  * Verbose
-* [versionconstants](versionconstants)
-* [versionlevel](versionlevel)
-* [debugconstants](debugconstants)
-* [debuglevel](debuglevel)
-* [docdir](docdir)
-* [docname](docname)
-* [headerdir](headerdir)
-* [headername](headername)
+| D language APIs                                | Brief              |
+|------------------------------------------------|--------------------|
+| [debugconstants](debugconstants)     | Declare debug identifiers |
+| [debuglevel](debuglevel)             | Declare debug level |
+| [docdir](docdir)                     | Output dir for ddoc generation |
+| [docname](docname)                   | Filename for the ddoc output |
+| [flags](flags) | `CodeCoverage`, `Deprecated`, `Documentation`, `GenerateHeader`, `GenerateJSON`, `GenerateMap`, `NoBoundsCheck`, `Profile`, `Quiet`, `RetainPaths`, `SeparateCompilation`, `SymbolsLikeC`, `UnitTest`, `Verbose` |
+| [headerdir](headerdir)               | Output dir for interface file generation |
+| [headername](headername)             | Filename for the interface (.di) file |
+| [versionconstants](versionconstants)&nbsp;&nbsp; | Declare version identifiers |
+| [versionlevel](versionlevel)         | Declare version level |
 
 ### Example ###
 
