@@ -4,7 +4,7 @@ See premake [flags](https://github.com/premake/premake-core/wiki/flags) for usag
 
 ### Parameters ###
 
-| Flag                  | Description                                                                           |
+| Flag (D)              | Description                                                                           |
 |-----------------------|---------------------------------------------------------------------------------------|
 | CodeCoverage          | Generate code to perform code coverage analysis. [doc](http://dlang.org/dmd-windows.html#switch-cov) |
 | Deprecated            | Allow deprecated features. [doc](http://dlang.org/dmd-windows.html#switch-d)          |
@@ -21,6 +21,24 @@ See premake [flags](https://github.com/premake/premake-core/wiki/flags) for usag
 | UnitTest              | Generate code to run unit tests. [doc](http://dlang.org/dmd-windows.html#switch-unittest) |
 | Verbose               | Verbose compiler output. [doc](http://dlang.org/dmd-windows.html#switch-v)            |
 
+
+| Flag (C/C++)          | Description                                                                           |
+|-----------------------|---------------------------------------------------------------------------------------|
+| CodeCoverage          | Generate code to perform code coverage analysis.                                      |
+| UnitTest              | Generate code to run unit tests.                                                      |
+| Verbose               | Verbose compiler output.                                                              |
+| ProfileGC             | Enable profiling runtime allocations                                                  |
+| StackFrame            | Always emit stack frames                                                              |
+| StackStomp            | Add stack stomp code                                                                  |
+| AllTemplateInst       | Generate code for all Template instantiations                                         |
+| BetterC               | Omit generating some runtime information and helper functions                         |
+| Main                  | Add default main() (e.g. for unit testing)                                            |
+| PerformSyntaxCheckOnly| Only perform syntax checks                                                            |
+| ShowCommandLine       | Show compiler command line                                                            |
+| ShowTLS               | List all variables going into thread local storage                                    |
+| ShowGC                | List all gc allocations including hidden ones                                         |
+| IgnorePragma          | Ignore unsupported pragmas                                                            |
+| ShowDependencies      | Print module dependencies                                                             |
 
 ### Applies To ###
 
